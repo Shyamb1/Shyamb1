@@ -1,6 +1,6 @@
 # Hi, I'm Shyam Babu 👋
 
-### B.Tech CSE & AIML | Aspiring Data Scientist | Machine Learning & AI Enthusiast
+### B.Tech CSE & AIML | Aspiring Data Analyst & Data Scientist | Machine Learning & AI Enthusiast
 
 I am a Computer Science student specializing in Artificial Intelligence and Machine Learning, with a strong interest in Data Science, Machine Learning, and practical AI applications.
 
@@ -99,8 +99,8 @@ End-to-end Machine Learning project using the Kaggle House Prices dataset.
 
 ## 🤝 Connect With Me
 
-- GitHub: [@ShyaRL heremb1](https://github.com/Shyamb1)
-- LinkedIn: [[Add your LinkedIn U](https://www.linkedin.com/in/shyam-babu-6b65a1303)]
+- GitHub: [@Shyam](https://github.com/Shyamb1)
+- LinkedIn: [[Shyam Babu](https://www.linkedin.com/in/shyam-babu-6b65a1303)]
 
 ---
 
